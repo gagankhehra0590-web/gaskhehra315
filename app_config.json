@@ -1,0 +1,14 @@
+{
+  "app_mode": "REAL_MONEY",
+  "withdrawal_settings": {
+    "require_level_up": false,
+    "min_level_required": 1,
+    "min_withdrawal_amount": 10.00,
+    "instant_withdrawal_enabled": true
+  },
+  "payout_gateways": 
+    "stripe_enabled": true,
+    "paypal_enabled": true
+  }
+}
+, app_link":https://play.google.com/store/apps/details?id=dragon.rush.rich.rdrslo
