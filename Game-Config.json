@@ -1,0 +1,21 @@
+{
+  "app_mode": "All plinko_Going into big amount",
+  "game_settings": {
+    "require_level_up": "increase to vip",
+    "min_levelup_required": 10,
+    "min_withdrawal_amount": 10.00,
+    "instant_withdrawal_enabled": true,
+    "plinko_drop_requirement": 3,
+    "plinko_price_multiplier": 0.59
+  },
+  "payout_gateways": {
+    "stripe_enabled": true,
+    "checkout_enabled": true,
+    "checkout_same_profit_time": true
+  },
+  "security": {
+    "client_seed": "a2a5f2ebe20fa1c7",
+    "server_seed": "19d4dfe05911997d474c2310839dfd2fda088b3fdde29c4ce445456a4e06117f",
+    "token": "isf694535646e93cd12ea67b7e91da72e3e0435857aecb4474e8f451ce68ad3749c801c05088716788e99d677e2a3bebe3"
+  }
+}
